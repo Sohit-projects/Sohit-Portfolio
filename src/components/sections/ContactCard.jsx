@@ -1,0 +1,16 @@
+
+export default function ContactCard({personalLinks}) {    
+    const Icon = personalLinks.icon;
+    return (
+        <div
+            className=" bg-gray-800 px-4 mx-2 rounded-lg p-6 shadow-lg hover:shadow-xl transition-shadow duration-300"
+        >
+            <a href={personalLinks.link} target="_blank" rel="noopener noreferrer"
+                
+                className="flex text-white hover:text-gray-300 text-xl font-semibold"
+            > <Icon size={30} />
+              <span className="ml-2">{personalLinks.name}</span>
+            </a>
+        </div>
+    );
+}
