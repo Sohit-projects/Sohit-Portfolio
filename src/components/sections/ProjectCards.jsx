@@ -2,11 +2,12 @@ export default function ProjectCard({ project }) {
   return (
     <div
       className="
-        group rounded-2xl border border-white/10
-        bg-gray-800 backdrop-blur
+        group rounded-2xl border border-gray-200 dark:border-white/10
+        bg-white dark:bg-gray-800 backdrop-blur
         p-6 flex flex-col justify-between
-        hover:border-gray-400/40
+        hover:border-gray-300 dark:hover:border-gray-400/40
         transition-all duration-300
+        shadow-md dark:shadow-none
       "
     >
       <div>
@@ -19,18 +20,18 @@ export default function ProjectCard({ project }) {
             />
           }
         </div>
-        <h2 className="text-3xl font-bold text-white mb-3">
+        <h2 className="text-3xl font-bold text-gray-900 dark:text-white mb-3">
           {project.title}
         </h2>
-        <h2 className="text-xl font-semibold text-blue-400 mb-2">
+        <h2 className="text-xl font-semibold text-blue-500 dark:text-blue-400 mb-2">
           {project.subTitle}
         </h2>
 
-        <p className="text-gray-200 text-sm mb-5 font-semibold leading-relaxed">
+        <p className="text-gray-700 dark:text-gray-200 text-sm mb-5 font-semibold leading-relaxed">
           {project.description}
         </p>
-      <p className="text-white text-l font-bold mb-4">Key Features:</p>
-      <div className="text-gray-300 text-sm mb-4 leading-relaxed">
+      <p className="text-gray-900 dark:text-white text-l font-bold mb-4">Key Features:</p>
+      <div className="text-gray-600 dark:text-gray-300 text-sm mb-4 leading-relaxed">
         <ul className="list-disc list-inside ">
           {project.features && project.features.map((feature, index) => (
             <li key={index}>{feature}</li>
@@ -43,8 +44,8 @@ export default function ProjectCard({ project }) {
             key={tech}
             className="
               text-xs px-3 py-1 rounded-2xl
-              bg-indigo-500/10 text-gray-200
-              border border-gray-500/20
+              bg-indigo-500/10 text-gray-700 dark:text-gray-200
+              border border-gray-300/30 dark:border-gray-500/20
             "
           >
             {tech}
@@ -55,13 +56,13 @@ export default function ProjectCard({ project }) {
       <div className="flex gap-10 mt-4">
         <button
           onClick={() => window.open(project.github, "_blank")}
-          className="text-white rounded-full bg-[#0f1419] hover:bg-[#0f1419]/90 focus:ring-4 focus:outline-none focus:ring-[#0f1419]/50 box-border border border-transparent font-medium leading-5 rounded-base text-sm px-4 py-2.5 text-center inline-flex items-center dark:hover:bg-[#24292F] dark:focus:ring-[#24292F]/55"
+          className="text-white rounded-full bg-[#0f1419] hover:bg-[#0f1419]/90 focus:ring-4 focus:outline-none focus:ring-[#0f1419]/50 box-border border border-transparent font-medium leading-5 text-sm px-4 py-2.5 text-center inline-flex items-center dark:hover:bg-[#24292F] dark:focus:ring-[#24292F]/55"
         width="24" height="24">
           GitHub Link
         </button> 
         <button
           onClick={() => window.open(project.live, "_blank")}
-          className="text-white rounded-full bg-gradient-to-r from-cyan-500 to-blue-500 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-cyan-300 dark:focus:ring-cyan-800 font-medium rounded-base text-sm px-4 py-2.5 text-center leading-5"
+          className="text-white rounded-full bg-gradient-to-r from-cyan-500 to-blue-500 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-cyan-300 dark:focus:ring-cyan-800 font-medium text-sm px-4 py-2.5 text-center leading-5"
         width="24" height="24">
           Live Demo
         </button>

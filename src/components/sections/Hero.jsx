@@ -5,8 +5,8 @@ export default function Hero() {
     return (
         <section id="hero" className="min-h-screen flex  items-center justify-center relative overflow-hidden">
             <div className="absolute inset-0 -z-10">
-                <div className="absolute inset-0 bg-gradient-to-br from-indigo-900/30 via-black to-black" />
-                <div className="absolute top-1/3 left-1/2 -translate-x-1/2 w-[600px] h-[600px] rounded-full bg-indigo-500/20 blur-[120px]" />
+                <div className="absolute inset-0 bg-gradient-to-br from-indigo-100 via-white to-white dark:from-indigo-900/30 dark:via-black dark:to-black" />
+                <div className="absolute top-1/3 left-1/2 -translate-x-1/2 w-[600px] h-[600px] rounded-full bg-indigo-500/10 dark:bg-indigo-500/20 blur-[120px]" />
             </div>
 
 
@@ -18,9 +18,9 @@ export default function Hero() {
                    
                     
                     
-                    className="text-5xl md:text-7xl font-bold text-white mb-6"
+                    className="text-5xl md:text-7xl font-bold text-gray-900 dark:text-white mb-6"
                 >
-                    Hi, I’m <span className="bg-gradient-to-r from-indigo-400 to-purple-400 bg-clip-text text-transparent">Sohit</span> 👋
+                    Hi, I’m <span className="bg-gradient-to-r from-indigo-500 to-purple-500 dark:from-indigo-400 dark:to-purple-400 bg-clip-text text-transparent">Sohit</span> 👋
                 </motion.h1>
 
 
@@ -28,7 +28,7 @@ export default function Hero() {
                     initial={{ opacity: 0 }}
                     animate={{ opacity: 1 }}
                     transition={{ delay: 2 }}
-                    className="text-2xl text-gray-200 font-semibold mb-3"
+                    className="text-2xl text-gray-700 dark:text-gray-200 font-semibold mb-3"
                 >
                     Full Stack MERN Developer
                 </motion.p>

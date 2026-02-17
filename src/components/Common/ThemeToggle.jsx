@@ -5,10 +5,11 @@ export default function ThemeToggle() {
 
   return (
     <button
-      // onClick={toggleTheme}
+      onClick={toggleTheme}
       className="
         ml-6 px-3 py-2 rounded-lg
-        bg-white/10 hover:bg-white/20
+        bg-gray-200 hover:bg-gray-300
+        dark:bg-white/10 dark:hover:bg-white/20
         transition-all duration-300
         text-lg
       "
