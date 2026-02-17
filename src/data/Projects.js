@@ -12,8 +12,8 @@ export const projects = [
       "UI for job prioritization and profit maximization",
       "Server-side logic for scheduling operations"
     ],
-    github: "https://github.com/yourusername/job-scheduler",
-    live: "#",
+    github: "https://github.com/Sohit-projects/Job-Schedular",
+    live: "https://job-schedular-2.onrender.com/",
   },
   {
     image: "https://images.pexels.com/photos/4218883/pexels-photo-4218883.jpeg",
@@ -27,16 +27,16 @@ export const projects = [
       "User-friendly interface for file selection and compression",
       "Maintains data integrity during compression and decompression"
     ],
-    github: "https://github.com/yourusername/portfolio",
+    github: "https://github.com/Sohit-projects/File-zipper",
     live: "#",
   },
    {
-    image: "https://images.pexels.com/photos/3861951/pexels-photo-3861951.jpeg",
+    image: "public/portfolio_ss.png",
     title: "Portfolio Website",
     subTitle:"Personal Developer Portfolio",
     description:
       "Personal developer portfolio built with React, Tailwind CSS and modern UI principles.",
-    tech: ["React", "Tailwind CSS", "Vite"],
+    tech: ["React", "Tailwind CSS", "JavaScript", "Framer Motion"],
     features: [
       "Responsive design for all devices",
       "Showcases projects and skills",
@@ -45,19 +45,5 @@ export const projects = [
     github: "https://github.com/yourusername/portfolio",
     live: "#",
   },
-  {
-    image: "https://images.pexels.com/photos/3861951/pexels-photo-3861951.jpeg",
-    title: "Portfolio Website",
-    subTitle:"Personal Developer Portfolio",
-    description:
-      "Personal developer portfolio built with React, Tailwind CSS and modern UI principles.",
-    tech: ["React", "Tailwind CSS", "Vite"],
-    features: [
-      "Responsive design for all devices",
-      "Showcases projects and skills",
-      "Smooth animations and transitions"
-    ],
-    github: "https://github.com/yourusername/portfolio",
-    live: "#",
-  },
+  
 ];

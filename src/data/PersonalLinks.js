@@ -1,35 +1,35 @@
-import { FaLinkedin, FaGithub, FaInstagram , FaTwitter } from "react-icons/fa";
-import { SiCodeforces , SiLeetcode } from "react-icons/si";
+import { FaLinkedin, FaGithub, FaInstagram  } from "react-icons/fa";
+import { SiCodeforces , SiLeetcode, SiGmail } from "react-icons/si";
 
 export const personalLinks = [
    {
     icon : FaLinkedin,
     name : "LinkedIn",
-    link : "",
+    link : "https://www.linkedin.com/in/sohit-7035772a7/",
    },
    {
     icon : SiCodeforces,
     name : "Codeforces",
-    link : "",
+    link : "https://codeforces.com/profile/sohitsolanki",
    },
    {
     icon : FaGithub,
     name : "GitHub",
-    link : " ",
+    link : "https://github.com/Sohit-projects",
    },
    {
-    icon : FaTwitter,
-    name : "Twitter",
-    link : " ",
+    icon : SiGmail,
+    name : "Gmail",
+    link : "mailto:sohitsolanki0001@gmail.com",
    },
    {
     icon : FaInstagram,
     name : "Instagram",
-    link : " ",
+    link : "https://www.instagram.com/imsohit_",
    },
    {
       icon : SiLeetcode,
       name : "LeetCode",
-      link : "",
+      link : "https://leetcode.com/u/sohit0001/",
    },
 ]

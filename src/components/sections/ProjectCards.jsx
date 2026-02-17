@@ -1,6 +1,8 @@
+import { motion } from "framer-motion";
 export default function ProjectCard({ project }) {
   return (
     <div
+      
       className="
         group rounded-2xl border border-gray-200 dark:border-white/10
         bg-white dark:bg-gray-800 backdrop-blur
@@ -10,7 +12,11 @@ export default function ProjectCard({ project }) {
         shadow-md dark:shadow-none
       "
     >
-      <div>
+      <motion.div
+        initial={{ opacity: 0, y:0 }}
+      whileInView={{ opacity: 1,y:0 }}
+      viewport={{ once: false }}
+      transition={{ duration: 2 }}>
         <div className="mb-7 scale-97 hover:scale-103 transition-transform duration-300">
           {
             <img
@@ -67,7 +73,7 @@ export default function ProjectCard({ project }) {
           Live Demo
         </button>
       </div>
-    </div>
+    </motion.div>
     </div>
   );
 }

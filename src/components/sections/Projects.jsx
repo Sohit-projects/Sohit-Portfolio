@@ -13,7 +13,7 @@ export default function Projects() {
                         transition={{ duration: 2  }}
                         initial={{ opacity: 0, y: 80 }}
                         whileInView={{ opacity: 0.9, y: 0 }}
-                        viewport={{ once: false }}
+                        viewport={{ once: true }}
                     >
                         <ProjectCard project={p} />
                     </motion.div>
